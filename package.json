@@ -1,0 +1,29 @@
+{
+  "name": "config-scraper",
+  "version": "1.0.0",
+  "description": "Automatically backup network device configurations with Git version control",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "pkg . --targets node18-win-x64 --output dist/config-scraper.exe"
+  },
+  "keywords": ["network", "config", "backup", "cisco", "juniper", "ssh"],
+  "author": "Quad 0 Consulting",
+  "license": "MIT",
+  "type": "commonjs",
+  "pkg": {
+    "assets": [
+      "index.html",
+      "public/**/*"
+    ],
+    "outputPath": "dist"
+  },
+  "dependencies": {
+    "simple-git": "^3.30.0",
+    "ssh2": "^1.17.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
